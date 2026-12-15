@@ -18,6 +18,6 @@ The firmware.uf2 can be flashed on the RP2 board as following:
 
 - The computer will mount the RP2 as a mass storage drive.
 
-- Drag and drop the \verb|firmware.uf2| file onto that drive. 
+- Drag and drop the "firmware.uf2" file onto that drive. 
 
 - The RP2 board will reboot automatically with the firmware active each time is plugged into an USB port.
